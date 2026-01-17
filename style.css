@@ -1,0 +1,72 @@
+/* Body styling */
+body {
+    font-family: 'Roboto', sans-serif;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    background: radial-gradient(circle at center, #1f1c2c, #928dab);
+}
+
+/* Timer container */
+.w {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    padding: 20px 30px;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 20px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.4);
+}
+
+/* Timer digits */
+.w h1 {
+    font-size: 70px;
+    font-weight: bold;
+    color: #00ffea;
+    background: rgba(0,0,0,0.4);
+    padding: 15px 25px;
+    border-radius: 15px;
+    text-shadow: 0 0 10px #00ffea, 0 0 20px #00ffea;
+    min-width: 80px;
+    text-align: center;
+}
+
+/* Separator ":" styling if added */
+.separator {
+    font-size: 70px;
+    font-weight: bold;
+    color: #fff;
+    text-shadow: 0 0 5px #fff;
+}
+
+/* Button container */
+.b {
+    display: flex;
+    gap: 25px;
+    margin-top: 30px;
+}
+
+/* Buttons styling */
+.b button {
+    padding: 15px 30px;
+    font-size: 20px;
+    font-weight: bold;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    background: linear-gradient(45deg, #ff4b1f, #1fddff);
+    color: #fff;
+    transition: 0.3s;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+}
+
+/* Hover effect for buttons */
+.b button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 25px rgba(0,0,0,0.4);
+    background: linear-gradient(45deg, #1fddff, #ff4b1f);
+}
